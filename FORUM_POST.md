@@ -236,19 +236,4 @@ xattr -cr /Applications/OpenClaw\ Manager.app
 - [ ] 插件系统：支持自定义扩展
 - [ ] 国际化：多语言支持
 
----
 
-## 八、开源信息
-
-- **GitHub**：[https://github.com/miku8miku/openclaw-manager](https://github.com/miku8miku/openclaw-manager)
-- **命令行版本**：[https://github.com/miku8miku/OpenClawInstaller](https://github.com/miku8miku/OpenClawInstaller)
-- **许可证**：MIT
-- **当前版本**：v0.0.7
-
-欢迎 Star ⭐、Fork、提 Issue 和 PR！
-
-如果你也在做 AI 助手相关的项目，或者对 Tauri 2.0 开发感兴趣，欢迎交流讨论 🙌
-
----
-
-*Made with ❤️ by OpenClaw Team*
